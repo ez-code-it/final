@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.op {
+    padding: 25px;
+    border-radius: 10px;
+    border: 3px solid pink;   
+    width: 350px;                
+}
+h2{
+margin-left: 85px;
+color:white;
+}
+label {
+    color: white;
+}
+.input-group {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;  
+    margin-bottom: 15px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: pink;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+}
+
